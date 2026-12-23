@@ -1,0 +1,6 @@
+{
+  "appId": "com.prisonlife.escape",
+  "appName": "PRISON LIFE: ESCAPE",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
