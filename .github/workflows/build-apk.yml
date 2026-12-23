@@ -1,3 +1,4 @@
+
 name: Build Android APK
 
 on:
@@ -11,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Download project
+      - name: Checkout
         uses: actions/checkout@v4
 
       - name: Setup Node.js
@@ -31,11 +32,11 @@ jobs:
       - name: Build web project
         run: npm run build
 
-      - name: Create Android project
-        run: npx cap add android
+      - name: Add Android platform
+        run: npx --yes @capacitor/cli add android
 
       - name: Sync Android
-        run: npx cap sync android
+        run: npx --yes cap sync android
 
       - name: Build APK
         run: |
