@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRISON LIFE: ESCAPE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game">
+    <div id="hud">
+      <h2>PRISON LIFE: ESCAPE</h2>
+      <p id="mission">Задание: Найди выход из блока.</p>
+    </div>
+    <div id="world">
+      <div id="player"></div>
+      <div id="exit">ВЫХОД</div>
+    </div>
+    <div id="controls">
+      <button onclick="move('left')">◀</button>
+      <button onclick="move('up')">▲</button>
+      <button onclick="move('down')">▼</button>
+      <button onclick="move('right')">▶</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
