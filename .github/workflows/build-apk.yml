@@ -29,14 +29,17 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Install Android platform
+        run: npm install @capacitor/android@^7.0.0
+
       - name: Build web project
         run: npm run build
 
       - name: Add Android platform
-        run: npx --yes @capacitor/cli add android
+        run: npx cap add android
 
       - name: Sync Android
-        run: npx --yes cap sync android
+        run: npx cap sync android
 
       - name: Build APK
         run: |
